@@ -57,26 +57,33 @@ export default function HomePage() {
               </div>
             </div>
             <div className="relative">
-              <div className="relative bg-white/50 rounded-3xl p-8 shadow-2xl backdrop-blur-sm">
-                <Image
-                  src="/hero-children-playing.png"
-                  alt="Niños felices jugando y aprendiendo"
-                  width={600}
-                  height={500}
-                  className="rounded-2xl shadow-lg"
-                />
-                <div className="absolute -bottom-4 -right-4 bg-predelta-soft-pink p-4 rounded-2xl shadow-lg">
-                  <div className="flex items-center gap-3">
-                    <div className="w-12 h-12 bg-predelta-logo-blue rounded-full flex items-center justify-center">
-                      <Smile className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <p className="font-quicksand font-bold text-predelta-logo-blue">¡Felicidad!</p>
-                      <p className="text-sm text-gray-600 font-nunito">Cada día</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <div className="relative bg-white/50 rounded-3xl p-8 shadow-2xl backdrop-blur-sm w-full h-[500px]">
+  <video
+    className="rounded-2xl shadow-lg w-full h-full object-cover"
+    autoPlay
+    loop
+    muted
+    playsInline
+  >
+    <source src="/video-web-home.mp4" type="video/mp4" />
+    <source src="/video-web-home.webm" type="video/webm" />
+    <source src="/video-web-home.ogv" type="video/ogg" />
+    Tu navegador no soporta el formato de video.
+  </video>
+
+  <div className="absolute -bottom-4 -right-4 bg-predelta-soft-pink p-4 rounded-2xl shadow-lg">
+    <div className="flex items-center gap-3">
+      <div className="w-12 h-12 bg-predelta-logo-blue rounded-full flex items-center justify-center">
+        <Smile className="w-6 h-6 text-white" />
+      </div>
+      <div>
+        <p className="font-quicksand font-bold text-predelta-logo-blue">¡Felicidad!</p>
+        <p className="text-sm text-gray-600 font-nunito">Cada día</p>
+      </div>
+    </div>
+  </div>
+</div>
+
             </div>
           </div>
         </div>
